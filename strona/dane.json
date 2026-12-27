@@ -25,7 +25,7 @@
     "2026-12-20|Engelberg|LPS|12:00k,13:30c",
     "2026-12-20|Engelberg|PS|16:00c~\"50\" z soboty",
     "2026-12-20|Predazzo|COC|09:00c",
-    "2026-12-27|Engelberg|COC|10:30o,13:30t,14:30p,15:30c",
+    "2026-12-27|Engelberg|COC|10:30o,13:30t,14:30p,15:45c",
     "2026-12-27|Oberstdorf|LPS|18:00o",
     "2026-12-27|Oberstdorf|PS|18:00o",
     "2026-12-28|Engelberg|COC|11:00p,12:00c",
@@ -174,54 +174,12 @@
     "2027-03-20|Planica|PS|08:45p~drużynowy,09:30c~drużynowy",
     "2027-03-21|Planica|PS|09:00p,10:00c"
   ],
-  "checked": "2026-12-20T18:18:36Z",
-  "changed": "2026-12-20T18:18:36Z",
+  "checked": "2026-12-27T09:26:35Z",
+  "changed": "2026-12-27T09:26:35Z",
   "status": "ok",
   "changes": [
     {
-      "text": "2026-12-20 · Engelberg · PS: 16:00c~„50” z soboty → 16:00c~\"50\" z soboty"
-    },
-    {
-      "text": "2026-12-20 · Predazzo · COC: 08:30p,09:20c → 09:00c"
-    },
-    {
-      "text": "2027-01-31 · Willingen · LPS: 13:15c~„40” z soboty → 13:15c~\"40\" z soboty"
-    },
-    {
-      "text": "2027-01-31 · Willingen · PS: 16:05c~„50” z soboty → 16:05c~\"50\" z soboty"
-    },
-    {
-      "text": "2027-02-05 · Lake Placid · LPS: 17:00o,21:30t,23:00c → 17:00o,21:30t"
-    },
-    {
-      "text": "2027-02-06 · Lake Placid · LPS: brak → 23:00c"
-    },
-    {
-      "text": "2027-02-07 · Lake Placid · LPS: ?d~mikst → brak"
-    },
-    {
-      "text": "2027-02-07 · Lake Placid · PS: ?d~mikst → 15:00p~mikst,16:00c~mikst"
-    },
-    {
-      "text": "2027-02-11 · Lahti · LPS: ?d → 10:00o,12:00t,13:45k,15:15c"
-    },
-    {
-      "text": "2027-02-12 · Brotterode · COC: brak → 17:00o"
-    },
-    {
-      "text": "2027-02-12 · Brotterode · ICOC: brak → 17:00o"
-    },
-    {
-      "text": "2027-02-12 · Lahti · LPS: ?d → 13:20k,14:50c"
-    },
-    {
-      "text": "2027-02-13 · Brotterode · COC: brak → 15:00t,16:00p,17:00c"
-    },
-    {
-      "text": "2027-02-13 · Brotterode · ICOC: brak → 11:00t,11:45p,12:30c"
-    },
-    {
-      "text": "2027-02-13 · Lahti · PS: ?d~drużynowy → 10:30o,12:15t,15:05c~drużynowy"
+      "text": "2026-12-27 · Engelberg · COC: 10:30o,13:30t,14:30p,15:30c → 10:30o,13:30t,14:30p,15:45c"
     }
   ],
   "alpine": [
@@ -334,6 +292,12 @@
     ],
     "2027-01-05|Flachau|SL|W": [
       "18:00"
+    ],
+    "2027-01-09|Adelboden|GS|M": [
+      "10:30"
+    ],
+    "2027-01-09|Val di Fassa|DH|W": [
+      "11:30"
     ]
   },
   "alpineMeta": {
@@ -351,8 +315,10 @@
       "2027-01-02|Kranjska Gora|GS|M",
       "2027-01-03|Kranjska Gora|SL|M",
       "2027-01-04|Flachau|GS|W",
-      "2027-01-05|Flachau|SL|W"
+      "2027-01-05|Flachau|SL|W",
+      "2027-01-09|Adelboden|GS|M",
+      "2027-01-09|Val di Fassa|DH|W"
     ],
-    "checked": "2026-12-23T09:39:27Z"
+    "checked": "2026-12-27T09:26:35Z"
   }
 }
