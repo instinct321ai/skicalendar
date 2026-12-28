@@ -298,6 +298,12 @@
     ],
     "2027-01-09|Val di Fassa|DH|W": [
       "11:30"
+    ],
+    "2027-01-10|Adelboden|SL|M": [
+      "10:30"
+    ],
+    "2027-01-10|Val di Fassa|SG|W": [
+      "11:30"
     ]
   },
   "alpineMeta": {
@@ -317,8 +323,10 @@
       "2027-01-04|Flachau|GS|W",
       "2027-01-05|Flachau|SL|W",
       "2027-01-09|Adelboden|GS|M",
-      "2027-01-09|Val di Fassa|DH|W"
+      "2027-01-09|Val di Fassa|DH|W",
+      "2027-01-10|Adelboden|SL|M",
+      "2027-01-10|Val di Fassa|SG|W"
     ],
-    "checked": "2026-12-27T09:26:35Z"
+    "checked": "2026-12-28T09:47:55Z"
   }
 }
