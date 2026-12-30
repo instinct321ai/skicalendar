@@ -218,6 +218,7 @@
     "2027-01-09|2027-01-09|Val di Fassa|W|DH",
     "2027-01-10|2027-01-10|Adelboden|M|SL",
     "2027-01-10|2027-01-10|Val di Fassa|W|SG",
+    "2027-01-14|2027-01-14|Wengen|M|SG",
     "2027-01-15|2027-01-15|Cortina d'Ampezzo|W|DH",
     "2027-01-15|2027-01-15|Wengen|M|SG",
     "2027-01-16|2027-01-16|Cortina d'Ampezzo|W|DH",
@@ -241,6 +242,7 @@
     "2027-02-20|2027-02-20|Lenzerheide|W|SG",
     "2027-02-21|2027-02-21|Garmisch-Partenkirchen|M|SG",
     "2027-02-21|2027-02-21|Lenzerheide|W|SG",
+    "2027-02-26|2027-02-26|Saalbach|M|DH",
     "2027-02-27|2027-02-27|Garmisch-Partenkirchen|W|DH",
     "2027-02-27|2027-02-27|Saalbach|M|DH",
     "2027-02-28|2027-02-28|Garmisch-Partenkirchen|W|DH",
@@ -327,6 +329,6 @@
       "2027-01-10|Adelboden|SL|M",
       "2027-01-10|Val di Fassa|SG|W"
     ],
-    "checked": "2026-12-28T09:47:55Z"
+    "checked": "2026-12-30T09:39:11Z"
   }
 }
