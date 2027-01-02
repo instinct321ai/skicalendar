@@ -306,6 +306,12 @@
     ],
     "2027-01-10|Val di Fassa|SG|W": [
       "11:30"
+    ],
+    "2027-01-15|Cortina d'Ampezzo|DH|W": [
+      "11:00"
+    ],
+    "2027-01-15|Wengen|SG|M": [
+      "12:30"
     ]
   },
   "alpineMeta": {
@@ -327,8 +333,10 @@
       "2027-01-09|Adelboden|GS|M",
       "2027-01-09|Val di Fassa|DH|W",
       "2027-01-10|Adelboden|SL|M",
-      "2027-01-10|Val di Fassa|SG|W"
+      "2027-01-10|Val di Fassa|SG|W",
+      "2027-01-15|Cortina d'Ampezzo|DH|W",
+      "2027-01-15|Wengen|SG|M"
     ],
-    "checked": "2026-12-30T09:39:11Z"
+    "checked": "2027-01-02T09:26:25Z"
   }
 }
